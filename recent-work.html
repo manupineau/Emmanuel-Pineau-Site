@@ -16,7 +16,7 @@
 <link rel="canonical" href="https://www.emmanuelpineau.net">
 <link rel="icon" type="image/x-icon" href="/images/Emmanuel-Pineau-logo-2025.png">
 <script>document.documentElement.classList.add('js')</script>
-<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="/assets/style.css">
 </head>
 <body>
 <header class="site-header">
@@ -42,6 +42,28 @@
 </div>
 
 <div class="masonry-gallery">
+  <a href="article-india-hair.html" class="masonry-item reveal">
+    <picture>
+    <!-- AVIF mobile : version allégée, 1200px de large -->
+    <source media="(max-width: 768px)" type="image/avif" 
+            srcset="images/new/india-hair/Emmanuel-Pineau-India-Hair-02-mobile.avif">
+    <!-- AVIF desktop : version pleine taille (~3000px) -->
+    <source type="image/avif" 
+            srcset="images/new/india-hair/Emmanuel-Pineau-India-Hair-02.avif">
+    <!-- 2. Version JPEG de secours pour MOBILE -->
+    <source srcset="images/new/india-hair/Emmanuel-Pineau-India-Hair-02-600.jpg" media="(max-width: 768px)" type="image/jpeg">
+    <!-- Secours final -->
+    <img src="images/new/india-hair/Emmanuel-Pineau-India-Hair-02.jpg"
+         alt="portrait of French actress India Hair lying on the floor and wearing a leather jacket"
+         loading="eager" fetchpriority="high">
+  </picture>
+    <span class="caption">  
+      <span class="index-num"></span>
+      <span class="title-group">
+        <span class="title">India Hair</span>
+        <span class="tag">Portrait</span>
+      </span>
+  </a>
   <a href="article-ADV-web-2026.html" class="masonry-item reveal">
     <picture>
     <!-- AVIF mobile : version allégée, 1200px de large -->
